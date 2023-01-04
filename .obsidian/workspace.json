@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "ea4dcc9e4e88f341",
+    "type": "split",
+    "children": [
+      {
+        "id": "631abc75a8618244",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8e8889d25b6fc088",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lore/Map.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "c63dd0730a854c0e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lore/Guild Pact.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "9797f8daf9123997",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session 1/Sawtooth prison.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "6e2c22ca1dcc23c2",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Session 1/275263762_1115210349244100_2818408667819769306_n.png"
+              }
+            }
+          },
+          {
+            "id": "9d933724a2b1f17a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PCs/Lawry.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a0514d50d210a1ea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PCs/Nitt.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "05e048987c19bd98",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PCs/Tonerus.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "60fcc5029e9eefb9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PCs/Lawry.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "69ca1ecac633f597",
+    "type": "split",
+    "children": [
+      {
+        "id": "b30684a9d4704f2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5ae09012b0dbbfa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "2b48aadd660f7e1d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "db8753a20b88e8a6",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "93207748ae200a83",
+    "type": "split",
+    "children": [
+      {
+        "id": "91f8a42d0d3049e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c3ce8632fe0ea15",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "PCs/Lawry.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "3653dbdf70783faa",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "PCs/Lawry.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "3609b67a5e63f675",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "8087b6f5938dbc90",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "PCs/Lawry.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "e5ae09012b0dbbfa",
+  "lastOpenFiles": [
+    "Lore/Guild Pact.md",
+    "Session 1/Session 1.md",
+    "Session 1/275263762_1115210349244100_2818408667819769306_n.png",
+    "Session 1/Dossier.md",
+    "Lore/Map.md",
+    "Wayfinder Club.md",
+    "PCs/Philogones.md",
+    "Lore/Office of the Guild Pact.md",
+    "PCs/Tonerus.md",
+    "PCs/Lawry.md"
+  ]
+}
