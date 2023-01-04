@@ -1,6 +1,6 @@
 
 ## Party:
-[[PC's#Lawry|Lawry]]
+[Lawry](PC's#Lawry)
 [[PC's#Philogenes|Philogenes]]
 [[PC's#Tonerus|Tonerus]]
 [[PC's#Nitt|Nitt]]
