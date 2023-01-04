@@ -1,2 +1,1 @@
 ## Dossier
-![[Dossier-template.pdf]]
