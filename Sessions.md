@@ -8,7 +8,7 @@
 ## Session 1
 - Party members receive note to "meet outside Sawtooth prison" to "help find something" from their Guild contacts
 - Mystery man approaches party
-	- Well tailored clothes - official from [[Lore#Office of The Guild Pact|Office of the Guild Pact]]
+	- Well tailored clothes - official from [Office of the Guild Pact](Lore#Office of The Guild Pact)
 	- Hands a [Dossier](Handouts#Dossier)
 	- Job to track down escaped criminal - Krinko
 		- Bring him back alive
