@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sessions.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -179,7 +179,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Sessions.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -202,7 +202,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sessions.md"
+                "file": "Home.md"
               }
             }
           }
@@ -215,8 +215,8 @@
   },
   "active": "c49ee02f63b80977",
   "lastOpenFiles": [
-    "Session 1/275263762_1115210349244100_2818408667819769306_n.png",
     "Sessions.md",
+    "Session 1/275263762_1115210349244100_2818408667819769306_n.png",
     "Handouts.md",
     "PC's.md",
     "Session 1/Dossier-template.pdf",
