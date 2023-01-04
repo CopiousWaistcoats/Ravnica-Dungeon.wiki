@@ -5,7 +5,6 @@
 [Tonerus](PC's#Tonerus)
 [Nitt](PC's#Nitt)
 
-
 ## Session 1
 - Party members receive note to "meet outside Sawtooth prison" to "help find something" from their Guild contacts
 - Mystery man approaches party
