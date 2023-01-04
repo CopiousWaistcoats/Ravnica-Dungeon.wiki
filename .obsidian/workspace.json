@@ -11,9 +11,27 @@
             "id": "8e8889d25b6fc088",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "Session 1/275263762_1115210349244100_2818408667819769306_n.png"
+              }
+            }
+          },
+          {
+            "id": "5bc21516b77400b9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          },
+          {
+            "id": "c49ee02f63b80977",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "Lore/Map.md",
+                "file": "Handouts.md",
                 "mode": "source",
                 "source": false
               }
@@ -23,24 +41,16 @@
             "id": "c63dd0730a854c0e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lore/Guild Pact.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
             "id": "9797f8daf9123997",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Session 1/Sawtooth prison.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
@@ -57,52 +67,36 @@
             "id": "9d933724a2b1f17a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Lawry.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
             "id": "a0514d50d210a1ea",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Nitt.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
             "id": "05e048987c19bd98",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Tonerus.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           },
           {
             "id": "60fcc5029e9eefb9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "PCs/Lawry.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -168,7 +162,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "PCs/Lawry.md",
+                "file": "Handouts.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -185,7 +179,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "PCs/Lawry.md",
+                "file": "Handouts.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -208,7 +202,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "PCs/Lawry.md"
+                "file": "Handouts.md"
               }
             }
           }
@@ -221,15 +215,15 @@
   },
   "active": "e5ae09012b0dbbfa",
   "lastOpenFiles": [
-    "Lore/Guild Pact.md",
-    "Session 1/Session 1.md",
-    "Session 1/275263762_1115210349244100_2818408667819769306_n.png",
-    "Session 1/Dossier.md",
-    "Lore/Map.md",
-    "Wayfinder Club.md",
+    "Session 1/Dossier-template.pdf",
+    "Sessions.md",
+    "Handouts.md",
+    "Session 1/Sawtooth prison.md",
+    "PC's.md",
+    "PCs/Nitt.md",
     "PCs/Philogones.md",
-    "Lore/Office of the Guild Pact.md",
-    "PCs/Tonerus.md",
-    "PCs/Lawry.md"
+    "PCs/Lawry.md",
+    "Lore.md",
+    "Home.md"
   ]
 }

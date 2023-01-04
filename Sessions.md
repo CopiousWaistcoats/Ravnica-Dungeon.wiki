@@ -1,14 +1,16 @@
 
-Party:
-[[Lawry]]
-[[Philogones]]
-[[Tonerus]]
-[[Nitt]]
+## Party:
+[[PC's#Lawry|Lawry]]
+[[PC's#Philogenes|Philogenes]]
+[[PC's#Tonerus|Tonerus]]
+[[PC's#Nitt|Nitt]]
 
-- "meet outside [[Sawtooth prison]]" for a quest
+
+## Session 1
+- Party members receive note to "meet outside Sawtooth prison" to "help find something" from their Guild contacts
 - Mystery man approaches party
-	- Well tailored clothes - official from [[Office of the Guild Pact]]
-	- Hands a [[Dossier]]
+	- Well tailored clothes - official from [[Lore#Office of The Guild Pact|Office of the Guild Pact]]
+	- Hands a [[Handouts]]
 	- Job to track down escaped criminal - Krinko
 		- Bring him back alive
 		- 10z in adv, 100z on return
@@ -29,7 +31,7 @@ Grate in plaza west has been recently moved.
 Open grate and descend into sewers - 30ft wide tunnel extends in both directions
 Follow Goblin footprints - find some rats
 
-[[Philogones]] takes 8 damage from rats
+[[PC's#Philogenes|Philogenes]] takes 8 damage from rats
 
 Continue through sewer, find bridge, ignore bridge.
 
@@ -42,12 +44,12 @@ Tracks lead to warehouse door - Boros Sigil
 
 Single goblin on guard
 
-[[Nitt]] unconscious. Twice
+[[PC's#Nitt|Nitt]] unconscious. Twice
 Two Goblins killed.
 Two more Goblins - killed
 Dock and warehouse set alight
 Whirring and clunking noises from warehouse
-[[Tonerus]] Unconcious.
+[[PC's#Tonerus|Tonerus]] Unconscious.
 CLIFFHANGER
 
 
