@@ -1,16 +1,16 @@
 
-## Party:
-[[PC's#Lawry|Lawry]]
-[[PC's#Philogenes|Philogenes]]
-[[PC's#Tonerus|Tonerus]]
-[[PC's#Nitt|Nitt]]
+## Party
+[Lawry](PC's#Lawry)
+[Philogenes](PC's#Philogenes)
+[Tonerus](PC's#Tonerus)
+[Nitt](PC's#Nitt)
 
 
 ## Session 1
 - Party members receive note to "meet outside Sawtooth prison" to "help find something" from their Guild contacts
 - Mystery man approaches party
 	- Well tailored clothes - official from [[Lore#Office of The Guild Pact|Office of the Guild Pact]]
-	- Hands a [[Handouts]]
+	- Hands a [Dossier](Handouts#Dossier)
 	- Job to track down escaped criminal - Krinko
 		- Bring him back alive
 		- 10z in adv, 100z on return
@@ -31,7 +31,7 @@ Grate in plaza west has been recently moved.
 Open grate and descend into sewers - 30ft wide tunnel extends in both directions
 Follow Goblin footprints - find some rats
 
-[[PC's#Philogenes|Philogenes]] takes 8 damage from rats
+[Philogenes](PC's#Philogenes) takes 8 damage from rats
 
 Continue through sewer, find bridge, ignore bridge.
 
@@ -44,12 +44,20 @@ Tracks lead to warehouse door - Boros Sigil
 
 Single goblin on guard
 
-[[PC's#Nitt|Nitt]] unconscious. Twice
+[Nitt](PC's#Nitt) unconscious. Twice
 Two Goblins killed.
 Two more Goblins - killed
 Dock and warehouse set alight
 Whirring and clunking noises from warehouse
-[[PC's#Tonerus|Tonerus]] Unconscious.
+[Tonerus](PC's#Tonerus) Unconscious.
+Krinko appears in a Mech, surviving part retreat towards sewers.
 CLIFFHANGER
 
+### Summary
+- Quest to recover Krinko alive
+- Gathered information in 10th District Plaza
+- Followed leads to tracks in Sewer
+- Followed Tracks to Krinko's warehouse, Foundry st
+- Goblins turned 50% of party into pincushions
+- The actual Boss showed up and we ran away
 

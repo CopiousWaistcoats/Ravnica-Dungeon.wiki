@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Handouts.md",
+                "file": "Sessions.md",
                 "mode": "source",
                 "source": false
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Handouts.md",
+                "file": "Sessions.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -179,7 +179,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Handouts.md",
+                "file": "Sessions.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -202,7 +202,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Handouts.md"
+                "file": "Sessions.md"
               }
             }
           }
@@ -213,17 +213,17 @@
     "width": 300,
     "collapsed": true
   },
-  "active": "e5ae09012b0dbbfa",
+  "active": "c49ee02f63b80977",
   "lastOpenFiles": [
-    "Session 1/Dossier-template.pdf",
+    "Session 1/275263762_1115210349244100_2818408667819769306_n.png",
     "Sessions.md",
     "Handouts.md",
-    "Session 1/Sawtooth prison.md",
     "PC's.md",
+    "Session 1/Dossier-template.pdf",
+    "Session 1/Sawtooth prison.md",
     "PCs/Nitt.md",
     "PCs/Philogones.md",
     "PCs/Lawry.md",
-    "Lore.md",
-    "Home.md"
+    "Lore.md"
   ]
 }
